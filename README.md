@@ -1,0 +1,2 @@
+# dstask10
+DATA STRUCTURE
